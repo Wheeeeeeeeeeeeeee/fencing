@@ -45,9 +45,9 @@ input::placeholder,textarea::placeholder{color:#7f8fbf}
 .bottomnav .badge{position:absolute;top:0;right:8px;font-size:10px;padding:0 5px}
 .t-Predictions{order:1}.t-Games{order:2}.t-Memes{order:3}.t-Leaderboard{order:4}.t-Profiles{order:5}
 .t-Tournaments{order:6}.t-Crates{order:7}.t-Cards{order:8}.t-Auctions{order:9}.t-Trades{order:10}.t-Math{order:11}.t-Quotes{order:12}.t-Addresses{order:13}.t-Announcements{order:14}.t-Badges{order:15}.t-Suggestions{order:16}.t-Updates{order:17}
-.t-Predictions::before{content:"\1F52E"}.t-Games::before{content:"\1F3AE"}.t-Memes::before{content:"\1F5BC\FE0F"}.t-Leaderboard::before{content:"\1F3C6"}.t-Profiles::before{content:"\1F464"}
-.t-Tournaments::before{content:"\1F93A"}.t-Crates::before{content:"\1F4E6"}.t-Cards::before{content:"\1F0CF"}.t-Auctions::before{content:"\1F528"}.t-Trades::before{content:"\1F501"}
-.t-Math::before{content:"\1F9EE"}.t-Quotes::before{content:"\1F4AC"}.t-Addresses::before{content:"\1F4CD"}.t-Announcements::before{content:"\1F4E2"}.t-Badges::before{content:"\1F396\FE0F"}.t-Suggestions::before{content:"\1F4A1"}.t-Updates::before{content:"\1F4DD"}
+.bottomnav .tab.t-Predictions::before{content:"\1F52E"}.bottomnav .tab.t-Games::before{content:"\1F3AE"}.bottomnav .tab.t-Memes::before{content:"\1F5BC\FE0F"}.bottomnav .tab.t-Leaderboard::before{content:"\1F3C6"}.bottomnav .tab.t-Profiles::before{content:"\1F464"}
+.bottomnav .tab.t-Tournaments::before{content:"\1F93A"}.bottomnav .tab.t-Crates::before{content:"\1F4E6"}.bottomnav .tab.t-Cards::before{content:"\1F0CF"}.bottomnav .tab.t-Auctions::before{content:"\1F528"}.bottomnav .tab.t-Trades::before{content:"\1F501"}
+.bottomnav .tab.bottomnav .tab.t-Math::before{content:"\1F9EE"}.bottomnav .tab.t-Quotes::before{content:"\1F4AC"}.bottomnav .tab.t-Addresses::before{content:"\1F4CD"}.bottomnav .tab.t-Announcements::before{content:"\1F4E2"}.bottomnav .tab.t-Badges::before{content:"\1F396\FE0F"}.bottomnav .tab.t-Suggestions::before{content:"\1F4A1"}.bottomnav .tab.t-Updates::before{content:"\1F4DD"}
 /* category chips / admin sub tabs keep pill style */
 .card .tabs:not(.bottomnav) .tab,.tabs:not(.bottomnav) .tab,.category-filters .tab{background:#16275a!important;color:#cfe0ff!important;border:2px solid var(--ink)!important;border-radius:999px;font-weight:900}
 .tabs:not(.bottomnav) .tab.active,.category-filters .tab.active{background:linear-gradient(#ffd86a,#e29a12)!important;color:#4a2a00!important}
